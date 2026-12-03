@@ -51,7 +51,7 @@ inputs:
     default: auto
   image:
     description: The Limbowatch image, pinned by digest (built and attested by the Limbowatch repository).
-    default: ghcr.io/limbowatch/limbowatch:0.1.0a22@sha256:593a8b2a8b407e69b89f19d35a13b54b42e82599cb6b8f6b77689b14d0f5a109
+    default: ghcr.io/limbowatch/limbowatch:0.1.0a23@sha256:48622872f3e8c5edfd383e4c05172557bf672c27ec329d1c62296a3af69c99c7
   osv-scanner-version:
     description: OSV-Scanner release to download with install "python" (checked against its SHA-256 sums).
     default: 2.7.1
@@ -60,7 +60,7 @@ inputs:
     default: https://github.com/limbowatch/limbowatch/archive
   limbowatch-ref:
     description: Limbowatch release tag to install with install "python".
-    default: v0.1.0a22
+    default: v0.1.0a23
 outputs:
   findings:
     description: Findings that aren't accepted (ignored).
