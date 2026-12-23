@@ -110,7 +110,7 @@ Every host, what it receives and the option that turns it off: [Security and dat
 | `extra-args` | | More `limbowatch scan` options. |
 | `install` | `auto` | `image`, `python` or `auto`. |
 | `image` | the release's image | The Limbowatch image, pinned by digest. |
-| `osv-scanner-version` | `2.8.0` | OSV-Scanner release for `install: python`. |
+| `osv-scanner-version` | `2.7.1` | OSV-Scanner release for `install: python`. |
 | `limbowatch-source` | GitHub archives | Where `<ref>.tar.gz` source archives are served, for `install: python`. |
 | `limbowatch-ref` | `v0.1.0a23` | Limbowatch release tag to install with `install: python`. |
 

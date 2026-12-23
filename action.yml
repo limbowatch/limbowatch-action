@@ -54,7 +54,7 @@ inputs:
     default: ghcr.io/limbowatch/limbowatch:0.1.0a23@sha256:48622872f3e8c5edfd383e4c05172557bf672c27ec329d1c62296a3af69c99c7
   osv-scanner-version:
     description: OSV-Scanner release to download with install "python" (checked against its SHA-256 sums).
-    default: 2.8.0
+    default: 2.7.1
   limbowatch-source:
     description: Where `<ref>.tar.gz` source archives are served, for install "python".
     default: https://github.com/limbowatch/limbowatch/archive
